@@ -116,6 +116,6 @@ Codex helped build the project milestone by milestone: repository skeleton, Twit
 
 ## Project links
 
-Codex Session ID: PENDING
+Codex Session ID: 01a18a49-b5b4-77e2-a875-8a4b65279be0
 
 Demo video: PENDING
